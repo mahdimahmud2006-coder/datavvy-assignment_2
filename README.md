@@ -146,7 +146,7 @@ VMS_UPLOAD_DIR=/data/vms-uploads
 ```
 
 4. Attach a persistent volume to the backend at `/data`. The entrypoint initializes the upload subdirectory and runs Java as UID 10001. Keep this volume attached across redeploys.
-5. Generate a public domain. Railway provides `PORT`, which Spring Boot reads. The frontend API URL is `https://YOUR-BACKEND-DOMAIN/api`.
+5. The container uses `Asia/Dhaka` for expiry and monthly dashboard dates, matching the assignment’s Bangladesh context. Generate a public domain. Railway provides `PORT`, which Spring Boot reads. The frontend API URL is `https://YOUR-BACKEND-DOMAIN/api`.
 
 ### Netlify frontend
 
