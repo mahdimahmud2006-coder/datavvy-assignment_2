@@ -1,0 +1,12 @@
+**/.gradle/
+**/build/
+**/.dart_tool/
+**/node_modules/
+**/vms-uploads/
+**/.env
+**/.env.*
+*.log
+*.zip
+.DS_Store
+validation/
+VALIDATION_NOTES.md
