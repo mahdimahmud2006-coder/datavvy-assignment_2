@@ -95,7 +95,7 @@ The executable backend JAR is generated in `stark-vms-backend/build/libs/`; the 
 
 ## Assignment 2 usage
 
-Use Dashboard, Fleet, Drivers, Maintenance and Documents in the sidebar (or the menu on smaller screens). Fleet has search, status/expiry filters, a sort field selector and ascending/descending arrow. In Maintenance or Documents, choose a vehicle and search to load the matching fleet records before adding entries.
+Use Dashboard, Fleet, Drivers, Maintenance and Documents in the sidebar (or the menu on smaller screens). Fleet has search, status/expiry filters, a sort field selector and ascending/descending arrow. In Maintenance or Documents, click “Choose vehicle” to see available vehicles immediately. Type part of a plate, brand or model to filter automatically, or press Enter/the search icon. Select a result before adding entries.
 
 The existing seeded `driverName`/`driverPhone` text is retained as legacy data. Add roster entries in Drivers to track assignments. Service costs are shown in BDT; blank costs contribute zero to totals. Monthly summaries use the backend's calendar month.
 
